@@ -8,7 +8,9 @@
       "namespace": "android_app",
       "package_name": "com.aikimatthis.app",
       "sha256_cert_fingerprints": [
-        "1C:5F:F4:EF:86:F2:E3:C1:6F:92:36:41:77:66:73:EC:C1:1E:6C:CB:D7:96:40:CA:4A:E1:F3:A7:28:3A:09:23"
+        "1C:5F:F4:EF:86:F2:E3:C1:6F:92:36:41:77:66:73:EC:C1:1E:6C:CB:D7:96:40:CA:4A:E1:F3:A7:28:3A:09:23",
+        "CA:A0:26:55:F6:A3:9B:48:38:FA:D5:0B:39:B7:18:60:44:B5:8B:D3:48:38:D8:69:86:F5:6E:44:9C:61:30:51",
+        "A4:68:A1:3D:40:56:5A:33:86:65:BB:F5:35:20:BC:9B:3A:22:4D:9C:46:96:EE:1C:A2:69:E7:D6:E3:09:9A:AD"
       ]
     }
   }
