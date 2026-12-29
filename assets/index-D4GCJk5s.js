@@ -53,9 +53,9 @@ import{C as T,S as Ra,_ as As,a as js,b as i,c as a,d as o,g as s,h as c,i as l,
       <li>Composants : ${lD(`https://ui-sdk.dev/`,`UI SDK`)}</li>
     </ul></section>`],mentions:[`Mentions légales`,G`${dD}
     <section><h3>Éditeur</h3><p>AïkiMatthis, club d'aïkido porté par ${uD}. ${lD(`https://aikimatthis.com/`,`aikimatthis.com`)}</p>
-      <p>[Adresse du siège, numéro d'inscription de l'association, téléphone]</p></section>
+      <p>[Adresse du siège et numéro d'inscription de l'association]</p><p>Contact : ${fD}.</p></section>
     <section><h3>Responsable de la publication</h3><p>[Nom et fonction]</p></section>
-    <section><h3>Hébergement</h3><p>[Nom, adresse et téléphone de l'hébergeur]</p></section>
+    <section><h3>Hébergement</h3><p>La page : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. GitHub ne propose pas de téléphone : ${lD(`https://support.github.com/`,`support.github.com`)}.</p><p>Les données, gardées à Paris : Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapour 049513. Contact : privacy@supabase.com.</p></section>
     <section><h3>Contenus</h3><p>Les textes, les logos, les photos et les affiches appartiennent au club ou à leurs auteurs. L'application appartient à MaCaRoN Corporation. Demandez l'accord du club avant de les réutiliser.</p></section>
     <section><h3>Liens</h3><p>L'application renvoie vers le site du club, Google Agenda et des cagnottes. Le club ne gère pas ces autres services.</p></section>`],confidentialite:[`Confidentialité`,G`${dD}
     <section><h3>Qui est responsable</h3><p>${uD}, pour le club AïkiMatthis. Pour toute question sur vos données : ${fD}.</p></section>
