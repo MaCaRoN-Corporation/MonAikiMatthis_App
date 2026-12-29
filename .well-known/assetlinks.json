@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aikimatthis.app",
+      "sha256_cert_fingerprints": [
+        "1C:5F:F4:EF:86:F2:E3:C1:6F:92:36:41:77:66:73:EC:C1:1E:6C:CB:D7:96:40:CA:4A:E1:F3:A7:28:3A:09:23"
+      ]
+    }
+  }
+]
