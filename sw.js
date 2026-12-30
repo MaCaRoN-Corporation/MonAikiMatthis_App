@@ -25,5 +25,5 @@ const lire = async (demande) => {
 }
 self.addEventListener('fetch', (e) => {
   const { method, url, headers } = e.request, u = new URL(url)
-  if (method === 'GET' && u.origin === location.origin && !u.pathname.startsWith('/api/') && !headers.has('range')) e.respondWith(lire(e.request))
+  if (method === 'GET' && u.origin === location.origin && !u.pathname.startsWith('/api/') && !headers.has('range') && e.request.cache !== 'no-store') e.respondWith(lire(e.request))
 })
