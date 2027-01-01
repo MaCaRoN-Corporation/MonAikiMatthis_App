@@ -6,7 +6,7 @@
     <section><h3>Ce que l'application enregistre</h3><ul>
       <li>Votre fiche : prénom, nom, date de naissance, adresse e-mail, rôles et liens entre parents et enfants.</li>
       <li>Vos cours : jours habituels et réponses « je viens » ou « je ne viens pas ».</li>
-      <li>Vos stages : « ça m'intéresse » ou « pas intéressé ».</li>
+      <li>Vos stages : « intéressé » ou « ultra impatient ».</li>
       <li>Vos connexions : date, adresse internet et type d'appareil.</li>
       <li>Vos notifications, vos choix et, dans l'application du téléphone, un identifiant pour vous les envoyer.</li>
       <li>Un journal des actions sensibles, comme un changement de rôle ou une suppression.</li>
@@ -21,7 +21,7 @@
       <li>Vous et, pour un enfant, ses parents reliés.</li>
       <li>Les professeurs : les présences aux cours.</li>
       <li>Les professeurs et le bureau (designers, secrétaires et administrateurs) : les personnes intéressées par un stage.</li>
-      <li>Les membres : le nom des professeurs qui donnent les cours.</li>
+      <li>Les membres : le nom des professeurs qui donnent les cours, et le nombre de personnes intéressées par un stage, sans leur nom.</li>
       <li>Le secrétariat : les fiches des membres.</li>
       <li>Les administrateurs : les fiches, les présences et le journal.</li>
     </ul></section>
@@ -32,6 +32,9 @@
       <li>Google Firebase transmet les notifications aux téléphones. Des données peuvent alors être traitées hors de l'Union européenne.</li>
       <li>Google Gemini, seulement si un professeur, un designer ou un administrateur active l'assistant d'écriture IA avec sa propre clé : il reçoit le texte à reformuler et la fiche du stage (date, lieu, tarif, professeurs et clubs), rien d'autre. Des données peuvent alors être traitées hors de l'Union européenne.</li>
       <li>Le site du club fournit les affiches des stages : il reçoit l'adresse internet de votre appareil.</li>
+      <li>OpenFreeMap fournit le dessin de la carte des stages, seulement si vous touchez une adresse : il reçoit l'adresse internet de votre appareil et la zone affichée.</li>
+      <li>Le service d'adresses de l'État (IGN) place les stages sur la carte : il reçoit seulement l'adresse du stage, rien sur vous.</li>
+      <li>Google Maps, Waze ou l'application de navigation de votre téléphone, seulement si vous touchez « Itinéraire » : elle reçoit l'adresse du stage. C'est elle qui vous demande votre position, l'application ne la connaît pas.</li>
     </ul></section>
     <section><h3>Combien de temps</h3><ul>
       <li>Fiche : jusqu'à votre départ du club ou la suppression de votre compte.</li>
